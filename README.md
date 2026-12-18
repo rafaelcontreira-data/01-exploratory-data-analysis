@@ -151,36 +151,6 @@ As visualizações serão utilizadas para compreender melhor a distribuição e 
 | Matplotlib | Construção de visualizações. |
 | Jupyter Notebook | Desenvolvimento e documentação das análises. |
 
-## 📁 Estrutura do repositório
-
-```text
-01-exploratory-data-analysis/
-│
-├── data/
-│   ├── raw/
-│   │   └── README.md
-│   │
-│   └── processed/
-│       └── README.md
-│
-├── notebooks/
-│   └── 01-exploratory-data-analysis.ipynb
-│
-├── images/
-│   └── README.md
-│
-├── README.md
-└── requirements.txt
-```
-
-### Organização das pastas
-
-- `data/raw/`: armazenamento dos dados originais.
-- `data/processed/`: armazenamento dos dados após as etapas de preparação.
-- `notebooks/`: notebooks com análises e experimentos.
-- `images/`: gráficos e imagens utilizados na documentação.
-- `requirements.txt`: dependências necessárias para executar o projeto.
-
 ## ▶️ Como executar o projeto
 
 ### 1. Clone o repositório
